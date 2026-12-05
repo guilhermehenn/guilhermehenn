@@ -36,4 +36,4 @@ Currently at CWI Software, supporting production environments for Lojas Renner, 
 
 ## Contact
 
-[Portfolio](https://guilhermehenn.com.br/) · [LinkedIn](https://www.linkedin.com/in/guilhermehenn/) · [Email](mailto:guilhermehenn@protonmail.com)
+[Portfolio](https://guilhermehenn.com/) · [LinkedIn](https://www.linkedin.com/in/guilhermehenn/) · [Email](mailto:guilhermehenn@protonmail.com)
