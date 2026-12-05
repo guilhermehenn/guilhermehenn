@@ -2,7 +2,7 @@
 
 Systems Analyst working in production application support for retail and e-commerce. I investigate incidents across logs, databases and APIs, and document what I find so the next case is faster to solve.
 
-Outside of work, I design and ship my own software products: two are open source, two are closed source.
+Outside of work, I design and ship my own software: two open-source tools, two closed-source products and a web toolkit for support work.
 
 ## What I work with
 
@@ -15,6 +15,10 @@ Outside of work, I design and ship my own software products: two are open source
 - **Development:** PowerShell · Python · TypeScript
 
 ## Projects
+
+### Web
+
+- [SupportKit](https://supportkit.com.br): browser-based toolkit for support and integration work, with JSON and SQL formatters, a log viewer, text and JSON diff, a Quartz cron interpreter and a JWT reader.
 
 ### Open source
 
