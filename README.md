@@ -1,6 +1,6 @@
 # Guilherme Henn
 
-Systems Analyst working in production application support for retail and e-commerce. I investigate incidents across logs, databases and APIs, and document what I find so the next case is faster to solve.
+Systems Analyst working in production application support for retail and e-commerce. I investigate incidents across logs, databases and APIs, and document what I find so the next case is faster to solve. I'm fluent in working with AI, from writing clear prompts to critically reviewing what it produces.
 
 Outside of work, I design and ship my own software: two open-source tools, two closed-source products and a web toolkit for support work.
 
@@ -13,6 +13,7 @@ Outside of work, I design and ship my own software: two open-source tools, two c
 - **Observability:** Dynatrace · Graylog · Grafana · Kibana
 - **Environments:** Linux · Windows · Jenkins · Git
 - **Development:** PowerShell · Python · TypeScript
+- **AI:** Claude · ChatGPT · LLMs · prompt engineering
 
 ## Projects
 
@@ -36,4 +37,4 @@ Currently at CWI Software, supporting production environments for Lojas Renner, 
 
 ## Contact
 
-[Portfolio](https://guilhermehenn.com/) · [LinkedIn](https://www.linkedin.com/in/guilhermehenn/) · [Email](mailto:guilhermehenn@protonmail.com)
+[Portfolio](https://guilhermehenn.com.br/) · [Résumé (PDF)](https://guilhermehenn.com.br/assets/cv/guilherme-henn-resume-en.pdf) · [LinkedIn](https://www.linkedin.com/in/guilhermehenn/) · [Email](mailto:guilhermehenn@protonmail.com)
