@@ -2,7 +2,7 @@
 
 Systems Analyst working in production application support for retail and e-commerce. I investigate incidents across logs, databases and APIs, and document what I find so the next case is faster to solve. I'm fluent in working with AI, from writing clear prompts to critically reviewing what it produces.
 
-Outside of work, I design and ship my own software: two open-source tools, two closed-source products and a web toolkit for support work.
+Outside of work, I design and ship my own software: four open-source tools, two closed-source products and a web toolkit for support work.
 
 ## What I work with
 
@@ -12,7 +12,7 @@ Outside of work, I design and ship my own software: two open-source tools, two c
 - **APIs & testing:** Postman · SoapUI · Newman
 - **Observability:** Dynatrace · Graylog · Grafana · Kibana
 - **Environments:** Linux · Windows · Jenkins · Git
-- **Development:** PowerShell · Python · TypeScript
+- **Development:** PowerShell · Python · TypeScript · Bash
 - **AI:** Claude · ChatGPT · LLMs · prompt engineering
 
 ## Projects
@@ -25,6 +25,8 @@ Outside of work, I design and ship my own software: two open-source tools, two c
 
 - **[WinForge](https://usewinforge.com.br/)**: Windows maintenance tool built in PowerShell: health check, cleanup, repairs, security audit, updates and app management via winget. GPL-3.0 · [repository](https://github.com/guilhermehenn/winforge)
 - **[Lume](https://uselume.app.br/)**: personal finance app that runs locally, covering expenses, investments and income-tax reports, with data kept on your own computer. AGPL-3.0 · [repository](https://github.com/guilhermehenn/lume)
+- **[FollowLens](https://github.com/guilhermehenn/FollowLens)**: compares who follows you with who you follow, from your own Instagram data export, in a single offline HTML report. Python with no dependencies. MIT
+- **[macript](https://github.com/guilhermehenn/macript)**: one-click maintenance script for macOS: updates macOS, App Store apps and Homebrew, and clears out old caches, logs and temporary files. MIT
 
 ### Closed source
 
