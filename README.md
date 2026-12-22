@@ -2,7 +2,7 @@
 
 Systems Analyst working in production application support for retail and e-commerce. I investigate incidents across logs, databases and APIs, and document what I find so the next case is faster to solve. I'm fluent in working with AI, from writing clear prompts to critically reviewing what it produces.
 
-Outside of work, I design and ship my own software: four open-source tools, two closed-source products and a web toolkit for support work.
+Outside of work, I design and ship my own software: five open-source tools, two closed-source products and a web toolkit for support work.
 
 ## What I work with
 
