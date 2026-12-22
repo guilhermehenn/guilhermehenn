@@ -4,6 +4,25 @@ Systems Analyst working in production application support for retail and e-comme
 
 Outside of work, I design and ship my own software: five open-source tools, two closed-source products and a web toolkit for support work.
 
+## Projects
+
+### Web
+
+- [SupportKit](https://supportkit.com.br): browser-based toolkit for support and integration work, with JSON and SQL formatters, a log viewer, text and JSON diff, a Quartz cron interpreter and a JWT reader.
+
+### Open source
+
+- **[WinForge](https://usewinforge.com.br/)**: Windows maintenance tool built in PowerShell: health check, cleanup, repairs, security audit, updates and app management via winget. 140+ stars and 2,400+ downloads since July 2026. GPL-3.0 · [repository](https://github.com/guilhermehenn/winforge)
+- **[Lume](https://uselume.app.br/)**: personal finance app that runs locally, covering expenses, investments and income-tax reports, with data kept on your own computer. Tested in CI on Windows, macOS and Linux. AGPL-3.0 · [repository](https://github.com/guilhermehenn/lume)
+- **[macript](https://github.com/guilhermehenn/macript)**: one-click maintenance script for macOS: updates macOS, App Store apps and Homebrew, and clears out old caches, logs and temporary files. MIT
+- **[Terminimal](https://github.com/guilhermehenn/terminimal)**: one-click setup for Windows Terminal on Windows 11: PowerShell 7, Oh My Posh, a Nerd Font, a graphite theme and CLI tools, with backup and a full uninstaller. MIT
+- **[FollowLens](https://github.com/guilhermehenn/FollowLens)**: compares who follows you with who you follow, from your own Instagram data export, in a single offline HTML report. Python with no dependencies. MIT
+
+### Closed source
+
+- **[Avyra](https://useavyra.com.br/)**: management system for aesthetics clinics, covering scheduling, patient records, inventory, finances and follow-up CRM.
+- **[Prancheta](https://pranchetafut.com.br/)**: desktop app for live football analytics that compares match pressure metrics against configurable criteria and logs every signal for review.
+
 ## What I work with
 
 - **Support & incidents:** application support, troubleshooting, root cause analysis, ServiceNow, change management
@@ -14,25 +33,6 @@ Outside of work, I design and ship my own software: five open-source tools, two 
 - **Environments:** Linux · Windows · Jenkins · Git
 - **Development:** PowerShell · Python · TypeScript · Bash
 - **AI:** Claude · ChatGPT · LLMs · prompt engineering
-
-## Projects
-
-### Web
-
-- [SupportKit](https://supportkit.com.br): browser-based toolkit for support and integration work, with JSON and SQL formatters, a log viewer, text and JSON diff, a Quartz cron interpreter and a JWT reader.
-
-### Open source
-
-- **[WinForge](https://usewinforge.com.br/)**: Windows maintenance tool built in PowerShell: health check, cleanup, repairs, security audit, updates and app management via winget. GPL-3.0 · [repository](https://github.com/guilhermehenn/winforge)
-- **[Lume](https://uselume.app.br/)**: personal finance app that runs locally, covering expenses, investments and income-tax reports, with data kept on your own computer. AGPL-3.0 · [repository](https://github.com/guilhermehenn/lume)
-- **[macript](https://github.com/guilhermehenn/macript)**: one-click maintenance script for macOS: updates macOS, App Store apps and Homebrew, and clears out old caches, logs and temporary files. MIT
-- **[Terminimal](https://github.com/guilhermehenn/terminimal)**: one-click setup for Windows Terminal on Windows 11: PowerShell 7, Oh My Posh, a Nerd Font, a graphite theme and CLI tools, with backup and a full uninstaller. MIT
-- **[FollowLens](https://github.com/guilhermehenn/FollowLens)**: compares who follows you with who you follow, from your own Instagram data export, in a single offline HTML report. Python with no dependencies. MIT
-
-### Closed source
-
-- **[Avyra](https://useavyra.com.br/)**: management system for aesthetics clinics, covering scheduling, patient records, inventory, finances and follow-up CRM.
-- **[Prancheta](https://pranchetafut.com.br/)**: desktop app for live football analytics that compares match pressure metrics against configurable criteria and logs every signal for review.
 
 ## Background
 
