@@ -8,7 +8,7 @@ Outside of work, I design and ship my own software: five open-source tools, two 
 
 ### Open source
 
-- **[WinForge](https://usewinforge.com.br/en/)**: Windows maintenance tool built in PowerShell: health check, cleanup, repairs, security audit, updates and app management via winget. 150+ stars and 2,400+ downloads since July 2026. GPL-3.0 · [repository](https://github.com/guilhermehenn/winforge)
+- **[WinForge](https://usewinforge.com.br/en/)**: Windows maintenance tool built in PowerShell: health check, cleanup, repairs, security audit, updates and app management via winget. 150+ stars and 3,000+ downloads since July 2026. GPL-3.0 · [repository](https://github.com/guilhermehenn/winforge)
 - **[Lume](https://uselume.app.br/)**: personal finance app that runs locally, covering expenses, investments and income-tax reports, with data kept on your own computer. Tested in CI on Windows, macOS and Linux. AGPL-3.0 · [repository](https://github.com/guilhermehenn/lume)
 - **[macript](https://github.com/guilhermehenn/macript)**: one-click maintenance script for macOS: updates macOS, App Store apps and Homebrew, and clears out old caches, logs and temporary files. Interface in Portuguese. MIT
 - **[Terminimal](https://github.com/guilhermehenn/terminimal)**: one-click setup for Windows Terminal on Windows 11: PowerShell 7, Oh My Posh, a Nerd Font, a graphite theme and CLI tools, with backup and a full uninstaller. Interface in Portuguese. MIT
