@@ -12,7 +12,7 @@ Outside of work, I design and ship my own software: five open-source tools, two 
 - **[Lume](https://uselume.app.br/)**: personal finance app that runs locally, covering expenses, investments and income-tax reports, with data kept on your own computer. Tested in CI on Windows, macOS and Linux. AGPL-3.0 · [repository](https://github.com/guilhermehenn/lume)
 - **[macript](https://github.com/guilhermehenn/macript)**: one-click maintenance script for macOS: updates macOS, App Store apps and Homebrew, and clears out old caches, logs and temporary files. Interface in Portuguese. MIT
 - **[Terminimal](https://github.com/guilhermehenn/terminimal)**: one-click setup for Windows Terminal on Windows 11: PowerShell 7, Oh My Posh, a Nerd Font, a graphite theme and CLI tools, with backup and a full uninstaller. Interface in Portuguese. MIT
-- **[FollowLens](https://github.com/guilhermehenn/FollowLens)**: compares who follows you with who you follow, from your own Instagram data export, in a single offline HTML report. Python with no dependencies. MIT
+- **[FollowLens](https://github.com/guilhermehenn/followlens)**: shows who follows you and who you follow on Instagram, from your own data export, in a single offline HTML report. Python with no dependencies. MIT
 
 ### Web
 
